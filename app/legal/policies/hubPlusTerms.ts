@@ -1,6 +1,8 @@
 import type { Policy } from "./types";
 
 // Supplied by StudyNL, September 2026. Reproduced verbatim — do not reword.
+// Revised December 2026 (Housing & Hub Plus brief): price €6.99 in section 3,
+// and "Help with Housing" (guidance only) in sections 1 and 9.
 //
 // Section 1 lists every Hub Plus benefit as included; the checkout page
 // (app/hub-plus/join) shows the same list, all as included.
@@ -10,7 +12,7 @@ export const hubPlusTerms: Policy = {
   title: "Hub Plus Membership Terms & Conditions",
   summary:
     "The terms governing your Hub Plus membership: what is included, pricing, renewal and cancellation.",
-  lastUpdated: "September 2026",
+  lastUpdated: "December 2026",
   intro: [
     {
       p: "These Terms & Conditions (“Terms”) govern your purchase and use of a Hub Plus membership provided through StudyNL (“StudyNL”, “we”, “us” or “our”).",
@@ -37,7 +39,7 @@ export const hubPlusTerms: Policy = {
             "Three ready-made CV templates – professionally structured CV templates that members can personalise for employment, internships and other applications.",
             "Three application and motivation letter templates – templates designed to assist members with preparing university, employment and other relevant applications.",
             "Priority Q&A with guided support – priority access to Hub Plus support and guidance channels, subject to reasonable availability and response times.",
-            "Verified housing route and premium property listings – access to Hub Plus housing resources, including selected or verified housing routes and premium property listings where available.",
+            "Help with Housing – access to informational resources and practical guidance to support members in their accommodation search.",
             "Partner guidance in one place – access to information, guidance and resources from StudyNL partners and relevant third-party providers.",
             "Early application and introductions to student associations – access to opportunities to apply early or request introductions to participating student associations, where available and subject to any eligibility or acceptance requirements imposed by the relevant organisation.",
             "Your own ISIC card, included – access to an ISIC card as part of Hub Plus membership, subject to applicable eligibility, verification, issuance and third-party provider requirements.",
@@ -76,7 +78,7 @@ export const hubPlusTerms: Policy = {
       heading: "3. Membership Price",
       blocks: [
         {
-          p: "Hub Plus currently costs €9.99 per month, including applicable VAT, unless a different price or promotional rate is clearly displayed before purchase.",
+          p: "Hub Plus currently costs €6.99 per month, including applicable VAT, unless a different price or promotional rate is clearly displayed before purchase.",
         },
         { p: "The total amount payable will be displayed before you complete your subscription." },
         { p: "Hub Plus is a recurring monthly subscription." },
@@ -168,19 +170,19 @@ export const hubPlusTerms: Policy = {
       ],
     },
     {
-      heading: "9. Housing and Property Listings",
+      heading: "9. Help with Housing",
       blocks: [
         {
-          p: "Hub Plus may provide members with access to verified housing routes, premium property listings, accommodation information and introductions to accommodation providers.",
+          p: "Hub Plus provides housing information and guidance to help members navigate their accommodation search.",
         },
         {
           p: "Unless expressly stated otherwise, StudyNL is not the landlord, letting agent, property manager or guarantor in relation to independently provided accommodation.",
         },
         {
-          p: "Members should review the applicable property information and contractual terms before entering into a tenancy or accommodation agreement.",
+          p: "Members should review the property information and contractual terms provided by the relevant landlord or accommodation provider before entering into a tenancy or accommodation agreement.",
         },
         {
-          p: "The availability of individual properties cannot be guaranteed, as accommodation may be withdrawn, reserved or let by the relevant provider.",
+          p: "StudyNL does not verify properties or accommodation providers and cannot guarantee the availability or suitability of any accommodation members find during their search.",
         },
       ],
     },

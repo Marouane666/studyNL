@@ -147,10 +147,8 @@ export default function AboutPage() {
           <Body>
             <p>{k("acc.p1")}</p>
             <p>{k("acc.p2")}</p>
-            <p>{k("acc.p3")}</p>
-            <p>{k("acc.p4")}</p>
           </Body>
-          <Closing>{k("acc.p5")}</Closing>
+          <Closing>{k("acc.p3")}</Closing>
         </Block>
 
         {/* Powered by graduates */}

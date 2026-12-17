@@ -127,7 +127,7 @@ export default function HubPlusJoinPage() {
             </p>
 
             <div className="mt-7 flex items-end gap-2">
-              <span className="text-4xl font-extrabold">€9,99</span>
+              <span className="text-4xl font-extrabold">{t("hubJoin.price")}</span>
               <span className="mb-1 text-sm text-white/60">{t("hubJoin.perMonth")}</span>
             </div>
 

@@ -224,9 +224,7 @@ export const GUIDES: Guide[] = [
       { headingKey: "guide.accommodation.s3.heading", bodyKey: "guide.accommodation.s3.body" },
     ],
     ctas: [
-      // Stays off until Verified Accommodation launches: it's unlisted for now.
-      { labelKey: "guide.cta.verifiedAccommodation", href: null },
-      { labelKey: "guide.cta.premiumListings", href: "/hub-plus", hubPlus: true },
+      { labelKey: "guide.cta.helpWithHousing", href: "/hub-plus/join", hubPlus: true },
     ],
     sources: [
       { label: "Renting a house", href: "https://www.government.nl/topics/housing/rented-housing", org: "Government of the Netherlands" },

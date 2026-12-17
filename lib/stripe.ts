@@ -40,7 +40,7 @@ export function stripe(): Stripe {
   return client;
 }
 
-/** The recurring €9.99/month Hub Plus price, created in the Stripe dashboard. */
+/** The recurring €6.99/month Hub Plus price (699 cents, VAT included), created in the Stripe dashboard. */
 export function hubPlusPriceId(): string {
   return requiredEnv("STRIPE_PRICE_ID");
 }

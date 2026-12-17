@@ -6,11 +6,12 @@
 
 /**
  * Revision of the Hub Plus policy set in force at checkout (Membership Terms +
- * Cancellation & Refund Policy, both supplied September 2026). Stamped onto
+ * Cancellation & Refund Policy, both supplied September 2026; Membership Terms
+ * revised December 2026 for the €6.99 price and Help with Housing). Stamped onto
  * every consent record. Bump it whenever the wording of either document
  * changes, so consents taken before and after stay distinguishable.
  */
-export const POLICY_VERSION = "2026-09";
+export const POLICY_VERSION = "2026-12";
 
 /**
  * Separate from POLICY_VERSION on purpose: the Privacy Policy is still the

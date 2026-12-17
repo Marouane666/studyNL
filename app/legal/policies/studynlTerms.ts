@@ -2,6 +2,8 @@ import { COMPANY, DETAIL_PENDING } from "@/lib/legal";
 import type { Policy } from "./types";
 
 // Supplied by StudyNL, September 2026. Reproduced verbatim — do not reword.
+// Section 8 revised December 2026 (Housing & Hub Plus brief): StudyNL gives
+// housing guidance only and does not verify properties or providers.
 //
 // BLOCKER BEFORE LAUNCH: section 31 identifies the trading company, and those
 // details are not known yet. They are read from COMPANY in lib/legal.ts — fill
@@ -20,7 +22,7 @@ export const studynlTerms: Policy = {
   title: "StudyNL Terms & Conditions",
   summary:
     "The general terms covering use of the StudyNL website, content, tools and partner referrals.",
-  lastUpdated: "September 2026",
+  lastUpdated: "December 2026",
   intro: [
     { p: "Welcome to StudyNL." },
     {
@@ -220,16 +222,13 @@ export const studynlTerms: Policy = {
       heading: "8. Accommodation and Housing",
       blocks: [
         {
-          p: "StudyNL may provide housing guides, property listings, housing search tools, accommodation opportunities, introductions or referrals to accommodation providers.",
+          p: "StudyNL provides general housing information and guidance, including housing guides, search guidance and links to independent housing resources.",
+        },
+        {
+          p: "StudyNL does not independently verify properties or accommodation providers and does not guarantee the availability or suitability of any accommodation.",
         },
         {
           p: "Unless expressly stated otherwise, StudyNL is not the landlord, property owner, letting agent, property manager or guarantor for independently provided accommodation.",
-        },
-        {
-          p: "The availability of accommodation can change rapidly, and a property displayed on StudyNL may no longer be available by the time you make an enquiry.",
-        },
-        {
-          p: "Where StudyNL describes accommodation or a provider as “verified”, this means that StudyNL has carried out the verification process applicable to that service at the relevant time. It does not constitute a guarantee against every possible issue or risk.",
         },
         {
           p: "Students remain responsible for reviewing accommodation information, contractual documentation and payment requirements before entering into an agreement.",
